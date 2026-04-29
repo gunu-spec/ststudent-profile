@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+.wrap {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+.hdr {
+    text-align: center;
+    border-top: 4px solid #2563eb;
+}
+
+.pic-box {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 15px;
+    background-color: #e2e8f0;
+    border-radius: 50%;
+    border: 3px solid #cbd5e1;
+    overflow: hidden;
+}
+
+.pic {
+    width: 100%;
+    height: 100%;
+    opacity: 0; 
+}
+
+.hdr h1 {
+    margin: 0 0 10px;
+    color: #111;
+    font-size: 28px;
+}
+
+.bio {
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.bio b { color: #2563eb; }
+.bio i { color: #d97706; }
+.bio u { color: #059669; text-decoration: underline; }
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.full {
+    grid-column: 1 / -1;
+}
+
+.sec-title {
+    font-size: 18px;
+    color: #2563eb;
+    border-bottom: 2px solid #eff6ff;
+    padding-bottom: 8px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cnt-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cnt-list li {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.cnt-list a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.cnt-list a:hover {
+    text-decoration: underline;
+}
+
+.tbl-wrap {
+    overflow-x: auto;
+}
+
+.tbl {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.tbl th, .tbl td {
+    padding: 12px 15px;
+    border: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+.tbl th {
+    background-color: #f8fafc;
+    color: #334155;
+    font-weight: 600;
+}
+
+.tbl tr:nth-child(even) {
+    background-color: #fbfcfd;
+}
+
+.hb-list {
+    margin: 0;
+    padding-left: 20px;
+    color: #444;
+}
+
+.hb-list li {
+    margin-bottom: 8px;
+}
+
+.ftr {
+    text-align: center;
+    padding: 20px 0;
+    color: #888;
+    font-size: 14px;
+    margin-top: 10px;
+}
